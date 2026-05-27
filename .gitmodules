@@ -37,3 +37,9 @@
 [submodule "UKRmol-Scripts"]
 	path = UKRmol-Scripts
 	url = https://github.com/banana-bred/UKRmol-Scripts
+[submodule "Ukrmol-in"]
+	path = Ukrmol-in
+	url = https://github.com/banana-bred/Ukrmol-in
+[submodule "Ukrmol-out"]
+	path = Ukrmol-out
+	url = https://github.com/banana-bred/Ukrmol-out

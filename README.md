@@ -34,6 +34,12 @@ Various scripts that I use daily. Not all are science-related, but several are.
 ### [SEECS](https://github.com/banana-bred/SEECS)
 Solve  the 1D rovibrational Schrödinger Equation with Exterior Complex Scaling
 
+### [Ukrmol-in](https://github.com/banana-bred/Ukrmol-in)
+Copy of the UKRmol+ inner codes, with some small patches
+
+### [Ukrmol-out](https://github.com/banana-bred/Ukrmol-out)
+A copy o f the UKRmol+ outter region codes, with some patches
+
 ### [UKRmol-Scripts](https://github.com/banana-bred/UKRmol-Scripts)
 Tweaked versions of UKRmol-Scripts
 
