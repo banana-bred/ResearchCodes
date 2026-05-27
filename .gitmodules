@@ -1,0 +1,36 @@
+[submodule "ROTEX"]
+	path = ROTEX
+	url = https://github.com/banana-bred/ROTEX
+[submodule "WignerD"]
+	path = WignerD
+	url = https://github.com/banana-bred/WignerD
+[submodule "DEAR.jl"]
+	path = DEAR.jl
+	url = https://github.com/banana-bred/DEAR.jl
+[submodule "DRIP"]
+	path = DRIP
+	url = https://github.com/banana-bred/DRIP
+[submodule "SEECS"]
+	path = SEECS
+	url = https://github.com/banana-bred/SEECS
+[submodule "WhittakerCoulomb.jl"]
+	path = WhittakerCoulomb.jl
+	url = https://github.com/banana-bred/WhittakerCoulomb.jl
+[submodule "scripts"]
+	path = scripts
+	url = https://github.com/banana-bred/scripts
+[submodule "DRIP-old-"]
+	path = DRIP-old-
+	url = https://github.com/banana-bred/DRIP-old-
+[submodule "CDMSreader"]
+	path = CDMSreader
+	url = https://github.com/banana-bred/CDMSreader
+[submodule "bsprvse"]
+	path = bsprvse
+	url = https://github.com/banana-bred/bsprvse
+[submodule "libcoul90"]
+	path = libcoul90
+	url = https://github.com/banana-bred/libcoul90
+[submodule "libcoulcc"]
+	path = libcoulcc
+	url = https://github.com/banana-bred/libcoulcc
