@@ -34,3 +34,6 @@
 [submodule "libcoulcc"]
 	path = libcoulcc
 	url = https://github.com/banana-bred/libcoulcc
+[submodule "UKRmol-Scripts"]
+	path = UKRmol-Scripts
+	url = https://github.com/banana-bred/UKRmol-Scripts

@@ -34,6 +34,9 @@ Various scripts that I use daily. Not all are science-related, but several are.
 ### [SEECS](https://github.com/banana-bred/SEECS)
 Solve  the 1D rovibrational Schrödinger Equation with Exterior Complex Scaling
 
+### [UKRmol-Scripts](https://github.com/banana-bred/UKRmol-Scripts)
+Tweaked versions of UKRmol-Scripts
+
 ### [WhittakerCoulomb.jl](https://github.com/banana-bred/WhittakerCoulomb.jl)
 Evaluation of Whittaker functions and Whittaker Coulomb functions
 
